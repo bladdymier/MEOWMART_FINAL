@@ -115,11 +115,3 @@ meowmart/
 - The program supports one admin and runs on one computer. SQLite on a shared network drive is not safe.
 - There are no sales reports, receipts, or password reset.
 
-## Screenshots
-
-Add screenshots here after you run the app, for example:
-
-```markdown
-<img width="921" height="747" alt="image" src="https://github.com/user-attachments/assets/c2a7ecb1-5d10-40c2-b4fa-27aaa0dd7b50" />
-
-```
